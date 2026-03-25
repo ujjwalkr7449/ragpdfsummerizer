@@ -19,3 +19,4 @@ Chat with your PDFs using RAG (Retrieval Augmented Generation) powered by Groq L
 
 ## Files
 - Exclude temp PDFs via .gitignore
+# ragpdfsummerizer
